@@ -1,3 +1,7 @@
+## Unreleased
+
+- Add `SaferInitialize.defer` to avoid N+1 checks (#6)
+
 ## 0.3.0
 
 - Support message option with Proc (#3)
